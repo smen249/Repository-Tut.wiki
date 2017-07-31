@@ -1,5 +1,5 @@
 ```ruby
-    def foo
+   def foo
         puts 'bar'
-    end
+   end
 ```
